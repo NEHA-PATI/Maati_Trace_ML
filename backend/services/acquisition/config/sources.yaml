@@ -1,0 +1,230 @@
+schema_version: 1
+storage:
+  raw_prefix: raw
+  catalog_prefix: catalog
+  control_prefix: control
+  quarantine_prefix: quarantine
+  processed_prefix: processed
+  features_prefix: features
+  evidence_prefix: field_evidence
+defaults:
+  time_chunk_days: 31
+  spatial_bbox_degrees: 0.25
+  max_concurrent_per_source: 2
+  timeout_seconds: 90
+  max_attempts: 5
+  # All source links/metadata are retained; previews and docs are not raw science.
+  asset_roles: [data, quality, metadata]
+sources:
+  sentinel_2_l2a:
+    adapter: stac
+    endpoint: https://planetarycomputer.microsoft.com/api/stac/v1
+    collection: sentinel-2-l2a
+    provider: planetary_computer
+    earliest: '2016-01-01'
+    auth: planetary_computer
+    policy: {include: [coastal, blue, green, red, rededge1, rededge2, rededge3, nir, nir08, swir16, swir22, scl, aot, wvp, qa60, cloud, snow], allow_additional_science: true}
+  sentinel_1_rtc:
+    adapter: stac
+    endpoint: https://planetarycomputer.microsoft.com/api/stac/v1
+    collection: sentinel-1-rtc
+    provider: planetary_computer
+    earliest: '2014-10-01'
+    auth: planetary_computer_account
+    policy: {include: [vv, vh, hh, hv], allow_additional_science: true}
+  landsat_c2_l2:
+    adapter: stac
+    endpoint: https://planetarycomputer.microsoft.com/api/stac/v1
+    collection: landsat-c2-l2
+    provider: planetary_computer
+    earliest: '1982-01-01'
+    auth: planetary_computer
+    policy: {allow_additional_science: true, include: [qa_pixel, qa_radsat, sr_qa_aerosol, sr_cloud_qa, st_qa, st_cdist, st_emis, st_emsd, st_atran, st_drad, st_trad, st_urad]}
+  gpm_imerg_early:
+    adapter: cmr
+    endpoint: https://cmr.earthdata.nasa.gov/search/granules.json
+    short_name: GPM_3IMERGHHE
+    version: '07'
+    earliest: '2000-06-01'
+    auth: earthdata
+    policy: {allow_additional_science: true}
+  gpm_imerg_late:
+    adapter: cmr
+    endpoint: https://cmr.earthdata.nasa.gov/search/granules.json
+    short_name: GPM_3IMERGHHL
+    version: '07'
+    earliest: '2000-06-01'
+    auth: earthdata
+    policy: {allow_additional_science: true}
+  gpm_imerg_final:
+    adapter: cmr
+    endpoint: https://cmr.earthdata.nasa.gov/search/granules.json
+    short_name: GPM_3IMERGHH
+    version: '07'
+    earliest: '2000-06-01'
+    auth: earthdata
+    policy: {allow_additional_science: true}
+  cop_dem_glo30:
+    adapter: stac
+    endpoint: https://planetarycomputer.microsoft.com/api/stac/v1
+    collection: cop-dem-glo-30
+    provider: planetary_computer
+    static: true
+    policy: {allow_additional_science: true}
+  esa_worldcover:
+    adapter: stac
+    endpoint: https://planetarycomputer.microsoft.com/api/stac/v1
+    collection: esa-worldcover
+    provider: planetary_computer
+    earliest: '2020-01-01'
+    latest: '2021-12-31'
+    cadence: annual
+    policy: {allow_additional_science: true}
+  jrc_surface_water:
+    adapter: stac
+    endpoint: https://planetarycomputer.microsoft.com/api/stac/v1
+    collection: jrc-gsw
+    provider: planetary_computer
+    static: true
+    policy: {allow_additional_science: true}
+  era5_land:
+    adapter: cds
+    dataset: reanalysis-era5-land
+    earliest: '1950-01-01'
+    auth: cds
+    variables:
+      - 2m_temperature
+      - 2m_dewpoint_temperature
+      - 10m_u_component_of_wind
+      - 10m_v_component_of_wind
+      - surface_pressure
+      - skin_temperature
+      - volumetric_soil_water_layer_1
+      - volumetric_soil_water_layer_2
+      - volumetric_soil_water_layer_3
+      - volumetric_soil_water_layer_4
+      - soil_temperature_level_1
+      - soil_temperature_level_2
+      - soil_temperature_level_3
+      - soil_temperature_level_4
+      - total_precipitation
+      - snowfall
+      - snowmelt
+      - snow_depth
+      - snow_cover
+      - total_evaporation
+      - potential_evaporation
+      - evaporation_from_bare_soil
+      - evaporation_from_the_top_of_canopy
+      - evaporation_from_vegetation_transpiration
+      - evaporation_from_open_water_surfaces_excluding_oceans
+      - runoff
+      - surface_runoff
+      - sub_surface_runoff
+      - surface_solar_radiation_downwards
+      - surface_thermal_radiation_downwards
+      - surface_net_solar_radiation
+      - surface_net_thermal_radiation
+      - surface_latent_heat_flux
+      - surface_sensible_heat_flux
+      - leaf_area_index_low_vegetation
+      - leaf_area_index_high_vegetation
+    cds_variable_chunk: 8
+    cds_day_chunk: 1
+  soilgrids_v2:
+    adapter: wcs
+    endpoint_template: https://maps.isric.org/mapserv?map=/map/{property}.map
+    static: true
+    properties: [bdod, cec, cfvo, clay, nitrogen, ocd, ocs, soc, phh2o, sand, silt, wv0010, wv003, wv1500]
+    depths: [0-5cm, 5-15cm, 15-30cm, 30-60cm, 60-100cm, 100-200cm]
+    special_depths: {ocs: [0-30cm]}
+    statistics: [mean, Q0.05, Q0.5, Q0.95]
+    wcs_version: '2.0.1'
+  smap_l4:
+    adapter: cmr
+    endpoint: https://cmr.earthdata.nasa.gov/search/granules.json
+    short_name: SPL4SMGP
+    version: '008'
+    earliest: '2015-03-31'
+    auth: earthdata
+    policy: {allow_additional_science: true}
+  modis_et_forward:
+    adapter: cmr
+    endpoint: https://cmr.earthdata.nasa.gov/search/granules.json
+    short_name: MOD16A2
+    version: '061'
+    earliest: '2021-01-01'
+    auth: earthdata
+    policy: {allow_additional_science: true}
+  modis_et_gapfilled:
+    adapter: cmr
+    endpoint: https://cmr.earthdata.nasa.gov/search/granules.json
+    short_name: MOD16A2GF
+    version: '061'
+    earliest: '2000-01-01'
+    retrospective_only: true
+    auth: earthdata
+    policy: {allow_additional_science: true}
+  modis_lai_fpar:
+    adapter: cmr
+    endpoint: https://cmr.earthdata.nasa.gov/search/granules.json
+    short_name: MCD15A2H
+    version: '061'
+    earliest: '2002-07-04'
+    auth: earthdata
+    policy: {allow_additional_science: true}
+  open_meteo_issued_forecast:
+    adapter: forecast
+    endpoint: https://api.open-meteo.com/v1/forecast
+    mode: live_only
+    policy: {allow_additional_science: true}
+    variables: [temperature_2m, relative_humidity_2m, dew_point_2m, precipitation, rain, showers, precipitation_probability, wind_speed_10m, wind_direction_10m, wind_gusts_10m, cloud_cover, shortwave_radiation, vapour_pressure_deficit, reference_evapotranspiration, soil_moisture_0_to_1cm, soil_temperature_0cm]
+  chirps_v3_prelim:
+    adapter: https_archive
+    mode: manifest_required
+    stream: prelim
+    earliest: '1981-01-01'
+  chirps_v3_final_rnl:
+    adapter: https_archive
+    mode: manifest_required
+    stream: final_rnl
+    earliest: '1981-01-01'
+  chirps_v3_final_sat:
+    adapter: https_archive
+    mode: manifest_required
+    stream: final_sat
+    earliest: '1981-01-01'
+  modis_lst:
+    adapter: cmr
+    endpoint: https://cmr.earthdata.nasa.gov/search/granules.json
+    short_name: MOD11A1
+    version: '061'
+    earliest: '2000-02-24'
+    auth: earthdata
+    policy: {allow_additional_science: true}
+  hydrosheds_core:
+    adapter: https_archive
+    mode: manifest_required
+    static: true
+  hydrobasins:
+    adapter: https_archive
+    mode: manifest_required
+    static: true
+  hydrorivers:
+    adapter: https_archive
+    mode: manifest_required
+    static: true
+  esa_cci_landcover:
+    adapter: https_archive
+    mode: manifest_required
+    earliest: '1992-01-01'
+    latest: '2020-12-31'
+  mcd12q1_landcover:
+    adapter: cmr
+    endpoint: https://cmr.earthdata.nasa.gov/search/granules.json
+    short_name: MCD12Q1
+    version: '061'
+    earliest: '2001-01-01'
+    cadence: annual
+    auth: earthdata
+    policy: {allow_additional_science: true}

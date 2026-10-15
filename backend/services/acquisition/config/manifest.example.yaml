@@ -1,0 +1,12 @@
+# Copy to config/manifests.yaml only after confirming provider licence, tile, edition and exact URL.
+# Set MAATI_ACQ_MANIFEST=/app/config/manifests.yaml in both API and worker environments.
+# hydrosheds_core:
+#   - id: provider-native-file-identifier
+#     version: verified-release-version
+#     bbox: [west, south, east, north]
+#     assets:
+#       science:
+#         href: https://verified-provider.example/path/to/file
+#         type: application/octet-stream
+#         roles: [data]
+{}

@@ -1,0 +1,11 @@
+.env
+.env.*
+.venv
+__pycache__
+.pytest_cache
+data/raw
+logs
+models
+services/acquisition/config/manifests.yaml
+services/acquisition/config/manifests.generated.yaml
+backend.zip

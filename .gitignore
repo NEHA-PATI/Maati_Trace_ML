@@ -218,3 +218,34 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+
+
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+.env
+.env.*
+!.env.example
+
+data/
+models/
+logs/
+
+# Acquisition manifests can contain approved provider URLs, checksums, and
+# redistribution decisions; keep runtime/generated copies private.
+backend/services/acquisition/config/manifests.yaml
+backend/services/acquisition/config/manifests.generated.yaml
+backend/services/acquisition/config/esa_records.yaml
+
+# Keep empty project directories while ignoring their contents.
+!data/
+data/*
+!data/*/
+!data/*/.gitkeep
+!models/
+models/*
+!models/.gitkeep

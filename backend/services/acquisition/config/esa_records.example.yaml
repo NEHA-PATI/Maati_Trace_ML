@@ -1,0 +1,27 @@
+# Export exact records from the official ESA Climate Open Data Portal.
+# Do not replace this with a guessed URL. The generator refuses empty or
+# incomplete ESA records.
+#
+# The file may contain either a top-level list or:
+# esa_cci_landcover:
+#   - provider: ESA Climate Change Initiative
+#     product: CCI Land Cover MRLC annual map
+#     release: exact-portal-release
+#     id: exact-portal-file-id
+#     version: exact-portal-version
+#     href: https://exact-portal-download-url
+#     bbox: [-180.0, -90.0, 180.0, 90.0]
+#     start: "2005-01-01"
+#     end: "2005-12-31"
+#     format: GeoTIFF
+#     mime_type: image/tiff
+#     size_bytes: null
+#     sha256: null
+#     license: exact-ESA-licence
+#     redistribution: exact-ESA-permission
+#     assets:
+#       science:
+#         href: https://exact-portal-download-url
+#         type: image/tiff
+#         roles: [data]
+[]

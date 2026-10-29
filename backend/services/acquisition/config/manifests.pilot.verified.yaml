@@ -1,0 +1,794 @@
+chirps_v3_final_sat:
+- provider: Climate Hazards Center, UC Santa Barbara
+  product: CHIRPS v3 final daily satellite rainfall
+  release: v3.0
+  id: chirps-v3.0.sat.2024.01.01.tif
+  version: v3.0
+  href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.01.tif
+  bbox: &id001
+  - -180.0
+  - -60.0
+  - 180.0
+  - 60.0
+  start: '2024-01-01'
+  end: '2024-01-01'
+  format: GeoTIFF
+  mime_type: image/tiff
+  size_bytes: 11866618
+  sha256: null
+  license: CHIRPS v3 provider licence; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.01.tif
+      type: image/tiff
+      roles:
+      - data
+- provider: Climate Hazards Center, UC Santa Barbara
+  product: CHIRPS v3 final daily satellite rainfall
+  release: v3.0
+  id: chirps-v3.0.sat.2024.01.02.tif
+  version: v3.0
+  href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.02.tif
+  bbox: *id001
+  start: '2024-01-02'
+  end: '2024-01-02'
+  format: GeoTIFF
+  mime_type: image/tiff
+  size_bytes: 12408838
+  sha256: null
+  license: CHIRPS v3 provider licence; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.02.tif
+      type: image/tiff
+      roles:
+      - data
+- provider: Climate Hazards Center, UC Santa Barbara
+  product: CHIRPS v3 final daily satellite rainfall
+  release: v3.0
+  id: chirps-v3.0.sat.2024.01.03.tif
+  version: v3.0
+  href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.03.tif
+  bbox: *id001
+  start: '2024-01-03'
+  end: '2024-01-03'
+  format: GeoTIFF
+  mime_type: image/tiff
+  size_bytes: 12411616
+  sha256: null
+  license: CHIRPS v3 provider licence; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.03.tif
+      type: image/tiff
+      roles:
+      - data
+- provider: Climate Hazards Center, UC Santa Barbara
+  product: CHIRPS v3 final daily satellite rainfall
+  release: v3.0
+  id: chirps-v3.0.sat.2024.01.04.tif
+  version: v3.0
+  href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.04.tif
+  bbox: *id001
+  start: '2024-01-04'
+  end: '2024-01-04'
+  format: GeoTIFF
+  mime_type: image/tiff
+  size_bytes: 12209988
+  sha256: null
+  license: CHIRPS v3 provider licence; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.04.tif
+      type: image/tiff
+      roles:
+      - data
+- provider: Climate Hazards Center, UC Santa Barbara
+  product: CHIRPS v3 final daily satellite rainfall
+  release: v3.0
+  id: chirps-v3.0.sat.2024.01.05.tif
+  version: v3.0
+  href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.05.tif
+  bbox: *id001
+  start: '2024-01-05'
+  end: '2024-01-05'
+  format: GeoTIFF
+  mime_type: image/tiff
+  size_bytes: 12354370
+  sha256: null
+  license: CHIRPS v3 provider licence; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.05.tif
+      type: image/tiff
+      roles:
+      - data
+- provider: Climate Hazards Center, UC Santa Barbara
+  product: CHIRPS v3 final daily satellite rainfall
+  release: v3.0
+  id: chirps-v3.0.sat.2024.01.06.tif
+  version: v3.0
+  href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.06.tif
+  bbox: *id001
+  start: '2024-01-06'
+  end: '2024-01-06'
+  format: GeoTIFF
+  mime_type: image/tiff
+  size_bytes: 12537912
+  sha256: null
+  license: CHIRPS v3 provider licence; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.06.tif
+      type: image/tiff
+      roles:
+      - data
+- provider: Climate Hazards Center, UC Santa Barbara
+  product: CHIRPS v3 final daily satellite rainfall
+  release: v3.0
+  id: chirps-v3.0.sat.2024.01.07.tif
+  version: v3.0
+  href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.07.tif
+  bbox: *id001
+  start: '2024-01-07'
+  end: '2024-01-07'
+  format: GeoTIFF
+  mime_type: image/tiff
+  size_bytes: 12476758
+  sha256: null
+  license: CHIRPS v3 provider licence; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.07.tif
+      type: image/tiff
+      roles:
+      - data
+- provider: Climate Hazards Center, UC Santa Barbara
+  product: CHIRPS v3 final daily satellite rainfall
+  release: v3.0
+  id: chirps-v3.0.sat.2024.01.08.tif
+  version: v3.0
+  href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.08.tif
+  bbox: *id001
+  start: '2024-01-08'
+  end: '2024-01-08'
+  format: GeoTIFF
+  mime_type: image/tiff
+  size_bytes: 12442876
+  sha256: null
+  license: CHIRPS v3 provider licence; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.08.tif
+      type: image/tiff
+      roles:
+      - data
+- provider: Climate Hazards Center, UC Santa Barbara
+  product: CHIRPS v3 final daily satellite rainfall
+  release: v3.0
+  id: chirps-v3.0.sat.2024.01.09.tif
+  version: v3.0
+  href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.09.tif
+  bbox: *id001
+  start: '2024-01-09'
+  end: '2024-01-09'
+  format: GeoTIFF
+  mime_type: image/tiff
+  size_bytes: 12657580
+  sha256: null
+  license: CHIRPS v3 provider licence; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.09.tif
+      type: image/tiff
+      roles:
+      - data
+- provider: Climate Hazards Center, UC Santa Barbara
+  product: CHIRPS v3 final daily satellite rainfall
+  release: v3.0
+  id: chirps-v3.0.sat.2024.01.10.tif
+  version: v3.0
+  href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.10.tif
+  bbox: *id001
+  start: '2024-01-10'
+  end: '2024-01-10'
+  format: GeoTIFF
+  mime_type: image/tiff
+  size_bytes: 13073078
+  sha256: null
+  license: CHIRPS v3 provider licence; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.10.tif
+      type: image/tiff
+      roles:
+      - data
+- provider: Climate Hazards Center, UC Santa Barbara
+  product: CHIRPS v3 final daily satellite rainfall
+  release: v3.0
+  id: chirps-v3.0.sat.2024.01.11.tif
+  version: v3.0
+  href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.11.tif
+  bbox: *id001
+  start: '2024-01-11'
+  end: '2024-01-11'
+  format: GeoTIFF
+  mime_type: image/tiff
+  size_bytes: 12769132
+  sha256: null
+  license: CHIRPS v3 provider licence; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.11.tif
+      type: image/tiff
+      roles:
+      - data
+- provider: Climate Hazards Center, UC Santa Barbara
+  product: CHIRPS v3 final daily satellite rainfall
+  release: v3.0
+  id: chirps-v3.0.sat.2024.01.12.tif
+  version: v3.0
+  href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.12.tif
+  bbox: *id001
+  start: '2024-01-12'
+  end: '2024-01-12'
+  format: GeoTIFF
+  mime_type: image/tiff
+  size_bytes: 12615004
+  sha256: null
+  license: CHIRPS v3 provider licence; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.12.tif
+      type: image/tiff
+      roles:
+      - data
+- provider: Climate Hazards Center, UC Santa Barbara
+  product: CHIRPS v3 final daily satellite rainfall
+  release: v3.0
+  id: chirps-v3.0.sat.2024.01.13.tif
+  version: v3.0
+  href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.13.tif
+  bbox: *id001
+  start: '2024-01-13'
+  end: '2024-01-13'
+  format: GeoTIFF
+  mime_type: image/tiff
+  size_bytes: 12617362
+  sha256: null
+  license: CHIRPS v3 provider licence; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.13.tif
+      type: image/tiff
+      roles:
+      - data
+- provider: Climate Hazards Center, UC Santa Barbara
+  product: CHIRPS v3 final daily satellite rainfall
+  release: v3.0
+  id: chirps-v3.0.sat.2024.01.14.tif
+  version: v3.0
+  href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.14.tif
+  bbox: *id001
+  start: '2024-01-14'
+  end: '2024-01-14'
+  format: GeoTIFF
+  mime_type: image/tiff
+  size_bytes: 13210232
+  sha256: null
+  license: CHIRPS v3 provider licence; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.14.tif
+      type: image/tiff
+      roles:
+      - data
+- provider: Climate Hazards Center, UC Santa Barbara
+  product: CHIRPS v3 final daily satellite rainfall
+  release: v3.0
+  id: chirps-v3.0.sat.2024.01.15.tif
+  version: v3.0
+  href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.15.tif
+  bbox: *id001
+  start: '2024-01-15'
+  end: '2024-01-15'
+  format: GeoTIFF
+  mime_type: image/tiff
+  size_bytes: 12584448
+  sha256: null
+  license: CHIRPS v3 provider licence; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.15.tif
+      type: image/tiff
+      roles:
+      - data
+- provider: Climate Hazards Center, UC Santa Barbara
+  product: CHIRPS v3 final daily satellite rainfall
+  release: v3.0
+  id: chirps-v3.0.sat.2024.01.16.tif
+  version: v3.0
+  href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.16.tif
+  bbox: *id001
+  start: '2024-01-16'
+  end: '2024-01-16'
+  format: GeoTIFF
+  mime_type: image/tiff
+  size_bytes: 11573492
+  sha256: null
+  license: CHIRPS v3 provider licence; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.16.tif
+      type: image/tiff
+      roles:
+      - data
+- provider: Climate Hazards Center, UC Santa Barbara
+  product: CHIRPS v3 final daily satellite rainfall
+  release: v3.0
+  id: chirps-v3.0.sat.2024.01.17.tif
+  version: v3.0
+  href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.17.tif
+  bbox: *id001
+  start: '2024-01-17'
+  end: '2024-01-17'
+  format: GeoTIFF
+  mime_type: image/tiff
+  size_bytes: 11365740
+  sha256: null
+  license: CHIRPS v3 provider licence; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.17.tif
+      type: image/tiff
+      roles:
+      - data
+- provider: Climate Hazards Center, UC Santa Barbara
+  product: CHIRPS v3 final daily satellite rainfall
+  release: v3.0
+  id: chirps-v3.0.sat.2024.01.18.tif
+  version: v3.0
+  href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.18.tif
+  bbox: *id001
+  start: '2024-01-18'
+  end: '2024-01-18'
+  format: GeoTIFF
+  mime_type: image/tiff
+  size_bytes: 11153214
+  sha256: null
+  license: CHIRPS v3 provider licence; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.18.tif
+      type: image/tiff
+      roles:
+      - data
+- provider: Climate Hazards Center, UC Santa Barbara
+  product: CHIRPS v3 final daily satellite rainfall
+  release: v3.0
+  id: chirps-v3.0.sat.2024.01.19.tif
+  version: v3.0
+  href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.19.tif
+  bbox: *id001
+  start: '2024-01-19'
+  end: '2024-01-19'
+  format: GeoTIFF
+  mime_type: image/tiff
+  size_bytes: 11205304
+  sha256: null
+  license: CHIRPS v3 provider licence; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.19.tif
+      type: image/tiff
+      roles:
+      - data
+- provider: Climate Hazards Center, UC Santa Barbara
+  product: CHIRPS v3 final daily satellite rainfall
+  release: v3.0
+  id: chirps-v3.0.sat.2024.01.20.tif
+  version: v3.0
+  href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.20.tif
+  bbox: *id001
+  start: '2024-01-20'
+  end: '2024-01-20'
+  format: GeoTIFF
+  mime_type: image/tiff
+  size_bytes: 10912148
+  sha256: null
+  license: CHIRPS v3 provider licence; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.20.tif
+      type: image/tiff
+      roles:
+      - data
+- provider: Climate Hazards Center, UC Santa Barbara
+  product: CHIRPS v3 final daily satellite rainfall
+  release: v3.0
+  id: chirps-v3.0.sat.2024.01.21.tif
+  version: v3.0
+  href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.21.tif
+  bbox: *id001
+  start: '2024-01-21'
+  end: '2024-01-21'
+  format: GeoTIFF
+  mime_type: image/tiff
+  size_bytes: 10782518
+  sha256: null
+  license: CHIRPS v3 provider licence; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.21.tif
+      type: image/tiff
+      roles:
+      - data
+- provider: Climate Hazards Center, UC Santa Barbara
+  product: CHIRPS v3 final daily satellite rainfall
+  release: v3.0
+  id: chirps-v3.0.sat.2024.01.22.tif
+  version: v3.0
+  href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.22.tif
+  bbox: *id001
+  start: '2024-01-22'
+  end: '2024-01-22'
+  format: GeoTIFF
+  mime_type: image/tiff
+  size_bytes: 11242556
+  sha256: null
+  license: CHIRPS v3 provider licence; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.22.tif
+      type: image/tiff
+      roles:
+      - data
+- provider: Climate Hazards Center, UC Santa Barbara
+  product: CHIRPS v3 final daily satellite rainfall
+  release: v3.0
+  id: chirps-v3.0.sat.2024.01.23.tif
+  version: v3.0
+  href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.23.tif
+  bbox: *id001
+  start: '2024-01-23'
+  end: '2024-01-23'
+  format: GeoTIFF
+  mime_type: image/tiff
+  size_bytes: 11130614
+  sha256: null
+  license: CHIRPS v3 provider licence; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.23.tif
+      type: image/tiff
+      roles:
+      - data
+- provider: Climate Hazards Center, UC Santa Barbara
+  product: CHIRPS v3 final daily satellite rainfall
+  release: v3.0
+  id: chirps-v3.0.sat.2024.01.24.tif
+  version: v3.0
+  href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.24.tif
+  bbox: *id001
+  start: '2024-01-24'
+  end: '2024-01-24'
+  format: GeoTIFF
+  mime_type: image/tiff
+  size_bytes: 10785638
+  sha256: null
+  license: CHIRPS v3 provider licence; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.24.tif
+      type: image/tiff
+      roles:
+      - data
+- provider: Climate Hazards Center, UC Santa Barbara
+  product: CHIRPS v3 final daily satellite rainfall
+  release: v3.0
+  id: chirps-v3.0.sat.2024.01.25.tif
+  version: v3.0
+  href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.25.tif
+  bbox: *id001
+  start: '2024-01-25'
+  end: '2024-01-25'
+  format: GeoTIFF
+  mime_type: image/tiff
+  size_bytes: 10560842
+  sha256: null
+  license: CHIRPS v3 provider licence; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.25.tif
+      type: image/tiff
+      roles:
+      - data
+- provider: Climate Hazards Center, UC Santa Barbara
+  product: CHIRPS v3 final daily satellite rainfall
+  release: v3.0
+  id: chirps-v3.0.sat.2024.01.26.tif
+  version: v3.0
+  href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.26.tif
+  bbox: *id001
+  start: '2024-01-26'
+  end: '2024-01-26'
+  format: GeoTIFF
+  mime_type: image/tiff
+  size_bytes: 11125824
+  sha256: null
+  license: CHIRPS v3 provider licence; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.26.tif
+      type: image/tiff
+      roles:
+      - data
+- provider: Climate Hazards Center, UC Santa Barbara
+  product: CHIRPS v3 final daily satellite rainfall
+  release: v3.0
+  id: chirps-v3.0.sat.2024.01.27.tif
+  version: v3.0
+  href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.27.tif
+  bbox: *id001
+  start: '2024-01-27'
+  end: '2024-01-27'
+  format: GeoTIFF
+  mime_type: image/tiff
+  size_bytes: 11311000
+  sha256: null
+  license: CHIRPS v3 provider licence; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.27.tif
+      type: image/tiff
+      roles:
+      - data
+- provider: Climate Hazards Center, UC Santa Barbara
+  product: CHIRPS v3 final daily satellite rainfall
+  release: v3.0
+  id: chirps-v3.0.sat.2024.01.28.tif
+  version: v3.0
+  href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.28.tif
+  bbox: *id001
+  start: '2024-01-28'
+  end: '2024-01-28'
+  format: GeoTIFF
+  mime_type: image/tiff
+  size_bytes: 11327868
+  sha256: null
+  license: CHIRPS v3 provider licence; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.28.tif
+      type: image/tiff
+      roles:
+      - data
+- provider: Climate Hazards Center, UC Santa Barbara
+  product: CHIRPS v3 final daily satellite rainfall
+  release: v3.0
+  id: chirps-v3.0.sat.2024.01.29.tif
+  version: v3.0
+  href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.29.tif
+  bbox: *id001
+  start: '2024-01-29'
+  end: '2024-01-29'
+  format: GeoTIFF
+  mime_type: image/tiff
+  size_bytes: 11030296
+  sha256: null
+  license: CHIRPS v3 provider licence; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.29.tif
+      type: image/tiff
+      roles:
+      - data
+- provider: Climate Hazards Center, UC Santa Barbara
+  product: CHIRPS v3 final daily satellite rainfall
+  release: v3.0
+  id: chirps-v3.0.sat.2024.01.30.tif
+  version: v3.0
+  href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.30.tif
+  bbox: *id001
+  start: '2024-01-30'
+  end: '2024-01-30'
+  format: GeoTIFF
+  mime_type: image/tiff
+  size_bytes: 11309030
+  sha256: null
+  license: CHIRPS v3 provider licence; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.30.tif
+      type: image/tiff
+      roles:
+      - data
+- provider: Climate Hazards Center, UC Santa Barbara
+  product: CHIRPS v3 final daily satellite rainfall
+  release: v3.0
+  id: chirps-v3.0.sat.2024.01.31.tif
+  version: v3.0
+  href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.31.tif
+  bbox: *id001
+  start: '2024-01-31'
+  end: '2024-01-31'
+  format: GeoTIFF
+  mime_type: image/tiff
+  size_bytes: 11222364
+  sha256: null
+  license: CHIRPS v3 provider licence; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2024/chirps-v3.0.sat.2024.01.31.tif
+      type: image/tiff
+      roles:
+      - data
+hydrosheds_core:
+- provider: HydroSHEDS
+  product: HydroSHEDS v1.1 Asia void-filled DEM
+  release: v1.1
+  id: hyd_as_dem_15s.zip
+  version: v1.1
+  href: https://data.hydrosheds.org/file/hydrosheds-v1-dem/hyd_as_dem_15s.zip
+  bbox: &id002
+  - 25.0
+  - -10.0
+  - 180.0
+  - 60.0
+  start: null
+  end: null
+  format: GeoTIFF ZIP
+  mime_type: application/zip
+  size_bytes: 170843360
+  sha256: null
+  license: HydroSHEDS license agreement; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.hydrosheds.org/file/hydrosheds-v1-dem/hyd_as_dem_15s.zip
+      type: application/zip
+      roles:
+      - data
+hydrobasins:
+- provider: HydroSHEDS
+  product: HydroBASINS standard Asia levels 1-12
+  release: v1c
+  id: hybas_as_lev01-12_v1c.zip
+  version: v1c
+  href: https://data.hydrosheds.org/file/hydrobasins/standard/hybas_as_lev01-12_v1c.zip
+  bbox: *id002
+  start: null
+  end: null
+  format: Shapefile ZIP
+  mime_type: application/zip
+  size_bytes: 376386706
+  sha256: null
+  license: HydroSHEDS license agreement; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.hydrosheds.org/file/hydrobasins/standard/hybas_as_lev01-12_v1c.zip
+      type: application/zip
+      roles:
+      - data
+hydrorivers:
+- provider: HydroSHEDS
+  product: HydroRIVERS Asia
+  release: v1.0
+  id: HydroRIVERS_v10_as_shp.zip
+  version: v1.0
+  href: https://data.hydrosheds.org/file/HydroRIVERS/HydroRIVERS_v10_as_shp.zip
+  bbox: *id002
+  start: null
+  end: null
+  format: Shapefile ZIP
+  mime_type: application/zip
+  size_bytes: 90510995
+  sha256: null
+  license: HydroSHEDS license agreement; approval required
+  redistribution: pending_provider_terms_review
+  verified_at: '2026-10-14'
+  approval_status: pending
+  assets:
+    science:
+      href: https://data.hydrosheds.org/file/HydroRIVERS/HydroRIVERS_v10_as_shp.zip
+      type: application/zip
+      roles:
+      - data

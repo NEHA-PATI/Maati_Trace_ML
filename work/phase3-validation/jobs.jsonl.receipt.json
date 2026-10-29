@@ -1,0 +1,13 @@
+{
+  "plan_sha256": "85173d2964461916cae948911c585c146e82f8483bc61847cd8e241716c79b7e",
+  "jobs": 1,
+  "owner_resolution": 8,
+  "output_resolution": 12,
+  "aoi_sha256": "84e48a420f9d469c0da8376134aa32fece40429c8aa49d81412e83a0bef2dcdc",
+  "area_id": "local-check",
+  "boundary_version": "1",
+  "membership_file": "jobs.jsonl.membership.parquet",
+  "membership_sha256": "384df14f8db0aec799a583061fefc0e6642eb6864d6940d90d95b92931117b48",
+  "phase2_commit_uri": "file:///D:/Maati Trace ML/Maati ML/work/phase3-validation/fixture/commit.json",
+  "complete": true
+}

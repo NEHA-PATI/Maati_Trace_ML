@@ -1,0 +1,235 @@
+{
+  "build_id": "dd386430dcd316f0cdae4eb14de5b3bd3fb9c204bccb7826290700a7f7b875a0",
+  "quality": {
+    "build_id": "dd386430dcd316f0cdae4eb14de5b3bd3fb9c204bccb7826290700a7f7b875a0",
+    "evidence_rows": 51,
+    "failures": [],
+    "input_observations": 36,
+    "passed": true,
+    "rows": 18,
+    "states": {
+      "moisture_latest": {
+        "valid": 3
+      },
+      "moisture_mean_7d": {
+        "valid": 3
+      },
+      "moisture_slope_7d": {
+        "valid": 3
+      },
+      "ndvi_of_cell_means": {
+        "valid": 3
+      },
+      "nir_latest": {
+        "valid": 3
+      },
+      "red_latest": {
+        "valid": 3
+      }
+    }
+  },
+  "request": {
+    "calendar": {
+      "end": "2026-01-10",
+      "hour": 6,
+      "minute": 0,
+      "publication_lag_hours": 0.0,
+      "start": "2026-01-08",
+      "timezone": "Asia/Kolkata"
+    },
+    "cells": [
+      "8c3c80863ba19ff"
+    ],
+    "fixture_assets": [
+      {
+        "bytes": 7977,
+        "sha256": "e01d63f4bacbaee0c0866d8cacf70828737bdfd40d342b192c96b22ffe6f10a1",
+        "uri": "file:///D:/Maati%20Trace%20ML/Maati%20ML/work/phase4-validation/fixture/observations.parquet"
+      }
+    ],
+    "max_input_rows": 1000000,
+    "max_output_rows": 2000000,
+    "membership_version": null,
+    "release": "phase4-4.0.0-fixture",
+    "schema_version": "maati-feature-build-v1",
+    "snapshots": [],
+    "spec": {
+      "features": [
+        {
+          "alignment": "same_item",
+          "description": "Most recent eligible NIR.",
+          "epsilon": 1e-09,
+          "expected_step_hours": null,
+          "horizon_end_hours": 168.0,
+          "horizon_start_hours": 0.0,
+          "inputs": [
+            "nir"
+          ],
+          "max_input_skew_hours": null,
+          "min_coverage": 0.0,
+          "min_samples": 1,
+          "minimum_present_fraction": 0.0,
+          "name": "nir_latest",
+          "op": "latest",
+          "required": false,
+          "units": "1",
+          "window_hours": 168.0
+        },
+        {
+          "alignment": "same_item",
+          "description": "Most recent eligible red.",
+          "epsilon": 1e-09,
+          "expected_step_hours": null,
+          "horizon_end_hours": 168.0,
+          "horizon_start_hours": 0.0,
+          "inputs": [
+            "red"
+          ],
+          "max_input_skew_hours": null,
+          "min_coverage": 0.0,
+          "min_samples": 1,
+          "minimum_present_fraction": 0.0,
+          "name": "red_latest",
+          "op": "latest",
+          "required": false,
+          "units": "1",
+          "window_hours": 168.0
+        },
+        {
+          "alignment": "same_item",
+          "description": "NDVI from co-registered H3 band means, not mean native-pixel NDVI.",
+          "epsilon": 1e-09,
+          "expected_step_hours": null,
+          "horizon_end_hours": 168.0,
+          "horizon_start_hours": 0.0,
+          "inputs": [
+            "nir_latest",
+            "red_latest"
+          ],
+          "max_input_skew_hours": null,
+          "min_coverage": 0.0,
+          "min_samples": 1,
+          "minimum_present_fraction": 0.0,
+          "name": "ndvi_of_cell_means",
+          "op": "normalized_difference",
+          "required": false,
+          "units": "1",
+          "window_hours": 168.0
+        },
+        {
+          "alignment": "same_item",
+          "description": "Latest eligible moisture measurement.",
+          "epsilon": 1e-09,
+          "expected_step_hours": null,
+          "horizon_end_hours": 168.0,
+          "horizon_start_hours": 0.0,
+          "inputs": [
+            "soil_moisture"
+          ],
+          "max_input_skew_hours": null,
+          "min_coverage": 0.0,
+          "min_samples": 1,
+          "minimum_present_fraction": 0.0,
+          "name": "moisture_latest",
+          "op": "latest",
+          "required": false,
+          "units": "m3 m-3",
+          "window_hours": 168.0
+        },
+        {
+          "alignment": "same_item",
+          "description": "Seven-day sample mean.",
+          "epsilon": 1e-09,
+          "expected_step_hours": 24.0,
+          "horizon_end_hours": 168.0,
+          "horizon_start_hours": 0.0,
+          "inputs": [
+            "soil_moisture"
+          ],
+          "max_input_skew_hours": null,
+          "min_coverage": 0.4,
+          "min_samples": 3,
+          "minimum_present_fraction": 0.0,
+          "name": "moisture_mean_7d",
+          "op": "rolling_mean",
+          "required": false,
+          "units": "m3 m-3",
+          "window_hours": 168.0
+        },
+        {
+          "alignment": "same_item",
+          "description": "Linear daily moisture trend; not a stress diagnosis.",
+          "epsilon": 1e-09,
+          "expected_step_hours": null,
+          "horizon_end_hours": 168.0,
+          "horizon_start_hours": 0.0,
+          "inputs": [
+            "soil_moisture"
+          ],
+          "max_input_skew_hours": null,
+          "min_coverage": 0.0,
+          "min_samples": 3,
+          "minimum_present_fraction": 0.0,
+          "name": "moisture_slope_7d",
+          "op": "slope",
+          "required": false,
+          "units": "m3 m-3/day",
+          "window_hours": 168.0
+        }
+      ],
+      "mode": "operational",
+      "name": "land_signals",
+      "schema_version": "maati-feature-spec-v1",
+      "sources": [
+        {
+          "alias": "nir",
+          "class_code": null,
+          "forecast_value_kind": null,
+          "max_age_hours": 48.0,
+          "min_valid_fraction": 0.6,
+          "source_key": "synthetic",
+          "time_kind": "instant",
+          "units": "1",
+          "value_max": null,
+          "value_min": null,
+          "variable": "nir"
+        },
+        {
+          "alias": "red",
+          "class_code": null,
+          "forecast_value_kind": null,
+          "max_age_hours": 48.0,
+          "min_valid_fraction": 0.6,
+          "source_key": "synthetic",
+          "time_kind": "instant",
+          "units": "1",
+          "value_max": null,
+          "value_min": null,
+          "variable": "red"
+        },
+        {
+          "alias": "soil_moisture",
+          "class_code": null,
+          "forecast_value_kind": null,
+          "max_age_hours": 48.0,
+          "min_valid_fraction": 0.6,
+          "source_key": "synthetic",
+          "time_kind": "instant",
+          "units": "m3 m-3",
+          "value_max": null,
+          "value_min": null,
+          "variable": "soil_moisture"
+        }
+      ],
+      "version": "1"
+    },
+    "test_only": true
+  },
+  "schema_version": "maati-feature-manifest-v1",
+  "scientific_limits": [
+    "H3 does not increase native measurement resolution",
+    "cell-mean spectral ratios differ from mean pixel indices",
+    "retrospective outputs cannot certify operational backtests"
+  ],
+  "spec_hash": "cf73bb158f55e3934445dcfc3faf5fe48fadaab2a3723288a4ccc8e8a01a550d"
+}

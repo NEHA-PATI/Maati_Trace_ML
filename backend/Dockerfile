@@ -6,12 +6,18 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 
 WORKDIR /app
 
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends \
+       gdal-bin libgdal-dev libproj-dev libgeos-dev libnetcdf-dev libhdf5-dev libhdf4-alt-dev \
+    && rm -rf /var/lib/apt/lists/*
+
 COPY requirements.txt ./
 RUN pip install --upgrade pip && pip install -r requirements.txt
 
 COPY app ./app
 COPY services ./services
 COPY shared ./shared
+COPY config ./config
 COPY migrations ./migrations
 COPY docs ./docs
 COPY run.py .

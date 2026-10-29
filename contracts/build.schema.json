@@ -1,0 +1,489 @@
+{
+  "$defs": {
+    "Asset": {
+      "additionalProperties": false,
+      "properties": {
+        "uri": {
+          "title": "Uri",
+          "type": "string"
+        },
+        "sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Sha256",
+          "type": "string"
+        },
+        "bytes": {
+          "exclusiveMinimum": 0,
+          "title": "Bytes",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "uri",
+        "sha256",
+        "bytes"
+      ],
+      "title": "Asset",
+      "type": "object"
+    },
+    "Calendar": {
+      "additionalProperties": false,
+      "properties": {
+        "start": {
+          "format": "date",
+          "title": "Start",
+          "type": "string"
+        },
+        "end": {
+          "format": "date",
+          "title": "End",
+          "type": "string"
+        },
+        "timezone": {
+          "default": "Asia/Kolkata",
+          "title": "Timezone",
+          "type": "string"
+        },
+        "hour": {
+          "default": 6,
+          "maximum": 23,
+          "minimum": 0,
+          "title": "Hour",
+          "type": "integer"
+        },
+        "minute": {
+          "default": 0,
+          "maximum": 59,
+          "minimum": 0,
+          "title": "Minute",
+          "type": "integer"
+        },
+        "publication_lag_hours": {
+          "default": 0,
+          "maximum": 168,
+          "minimum": 0,
+          "title": "Publication Lag Hours",
+          "type": "number"
+        }
+      },
+      "required": [
+        "start",
+        "end"
+      ],
+      "title": "Calendar",
+      "type": "object"
+    },
+    "Feature": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "pattern": "^[a-z][a-z0-9_]{0,63}$",
+          "title": "Name",
+          "type": "string"
+        },
+        "op": {
+          "enum": [
+            "latest",
+            "rolling_mean",
+            "rolling_sum",
+            "rolling_min",
+            "rolling_max",
+            "rolling_std",
+            "slope",
+            "delta",
+            "anomaly_zscore",
+            "forecast_mean",
+            "forecast_sum",
+            "difference",
+            "ratio",
+            "normalized_difference",
+            "multiply"
+          ],
+          "title": "Op",
+          "type": "string"
+        },
+        "inputs": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Inputs",
+          "type": "array"
+        },
+        "units": {
+          "title": "Units",
+          "type": "string"
+        },
+        "window_hours": {
+          "default": 168,
+          "exclusiveMinimum": 0,
+          "maximum": 87840,
+          "title": "Window Hours",
+          "type": "number"
+        },
+        "min_samples": {
+          "default": 1,
+          "maximum": 100000,
+          "minimum": 1,
+          "title": "Min Samples",
+          "type": "integer"
+        },
+        "min_coverage": {
+          "default": 0,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Min Coverage",
+          "type": "number"
+        },
+        "expected_step_hours": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Expected Step Hours"
+        },
+        "horizon_start_hours": {
+          "default": 0,
+          "maximum": 720,
+          "minimum": 0,
+          "title": "Horizon Start Hours",
+          "type": "number"
+        },
+        "horizon_end_hours": {
+          "default": 168,
+          "exclusiveMinimum": 0,
+          "maximum": 720,
+          "title": "Horizon End Hours",
+          "type": "number"
+        },
+        "epsilon": {
+          "default": 1e-09,
+          "exclusiveMinimum": 0,
+          "title": "Epsilon",
+          "type": "number"
+        },
+        "required": {
+          "default": false,
+          "title": "Required",
+          "type": "boolean"
+        },
+        "minimum_present_fraction": {
+          "default": 0,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Minimum Present Fraction",
+          "type": "number"
+        },
+        "alignment": {
+          "default": "same_item",
+          "enum": [
+            "same_item",
+            "allow_mixed"
+          ],
+          "title": "Alignment",
+          "type": "string"
+        },
+        "max_input_skew_hours": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Max Input Skew Hours"
+        },
+        "description": {
+          "title": "Description",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "op",
+        "inputs",
+        "units",
+        "description"
+      ],
+      "title": "Feature",
+      "type": "object"
+    },
+    "Snapshot": {
+      "additionalProperties": false,
+      "properties": {
+        "dataset": {
+          "title": "Dataset",
+          "type": "string"
+        },
+        "snapshot": {
+          "minLength": 1,
+          "title": "Snapshot",
+          "type": "string"
+        }
+      },
+      "required": [
+        "dataset",
+        "snapshot"
+      ],
+      "title": "Snapshot",
+      "type": "object"
+    },
+    "Source": {
+      "additionalProperties": false,
+      "properties": {
+        "alias": {
+          "pattern": "^[a-z][a-z0-9_]{0,63}$",
+          "title": "Alias",
+          "type": "string"
+        },
+        "source_key": {
+          "title": "Source Key",
+          "type": "string"
+        },
+        "variable": {
+          "title": "Variable",
+          "type": "string"
+        },
+        "units": {
+          "title": "Units",
+          "type": "string"
+        },
+        "time_kind": {
+          "enum": [
+            "instant",
+            "mean",
+            "sum",
+            "composite",
+            "static",
+            "forecast"
+          ],
+          "title": "Time Kind",
+          "type": "string"
+        },
+        "min_valid_fraction": {
+          "default": 0.6,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Min Valid Fraction",
+          "type": "number"
+        },
+        "max_age_hours": {
+          "default": 240,
+          "exclusiveMinimum": 0,
+          "maximum": 263520,
+          "title": "Max Age Hours",
+          "type": "number"
+        },
+        "forecast_value_kind": {
+          "anyOf": [
+            {
+              "enum": [
+                "mean",
+                "total"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Forecast Value Kind"
+        },
+        "class_code": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Class Code"
+        },
+        "value_min": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Value Min"
+        },
+        "value_max": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Value Max"
+        }
+      },
+      "required": [
+        "alias",
+        "source_key",
+        "variable",
+        "units",
+        "time_kind"
+      ],
+      "title": "Source",
+      "type": "object"
+    },
+    "Spec": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "maati-feature-spec-v1",
+          "default": "maati-feature-spec-v1",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "name": {
+          "pattern": "^[a-z][a-z0-9_]{0,63}$",
+          "title": "Name",
+          "type": "string"
+        },
+        "version": {
+          "title": "Version",
+          "type": "string"
+        },
+        "mode": {
+          "default": "operational",
+          "enum": [
+            "operational",
+            "retrospective"
+          ],
+          "title": "Mode",
+          "type": "string"
+        },
+        "sources": {
+          "items": {
+            "$ref": "#/$defs/Source"
+          },
+          "maxItems": 128,
+          "minItems": 1,
+          "title": "Sources",
+          "type": "array"
+        },
+        "features": {
+          "items": {
+            "$ref": "#/$defs/Feature"
+          },
+          "maxItems": 256,
+          "minItems": 1,
+          "title": "Features",
+          "type": "array"
+        }
+      },
+      "required": [
+        "name",
+        "version",
+        "sources",
+        "features"
+      ],
+      "title": "Spec",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "maati-feature-build-v1",
+      "default": "maati-feature-build-v1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "release": {
+      "minLength": 5,
+      "title": "Release",
+      "type": "string"
+    },
+    "spec": {
+      "$ref": "#/$defs/Spec"
+    },
+    "calendar": {
+      "$ref": "#/$defs/Calendar"
+    },
+    "cells": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 2401,
+      "minItems": 1,
+      "title": "Cells",
+      "type": "array"
+    },
+    "snapshots": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Snapshot"
+      },
+      "title": "Snapshots",
+      "type": "array"
+    },
+    "fixture_assets": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Asset"
+      },
+      "title": "Fixture Assets",
+      "type": "array"
+    },
+    "test_only": {
+      "default": false,
+      "title": "Test Only",
+      "type": "boolean"
+    },
+    "max_input_rows": {
+      "default": 1000000,
+      "exclusiveMinimum": 0,
+      "maximum": 2000000,
+      "title": "Max Input Rows",
+      "type": "integer"
+    },
+    "max_output_rows": {
+      "default": 2000000,
+      "exclusiveMinimum": 0,
+      "maximum": 2000000,
+      "title": "Max Output Rows",
+      "type": "integer"
+    },
+    "membership_version": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Membership Version"
+    }
+  },
+  "required": [
+    "release",
+    "spec",
+    "calendar",
+    "cells"
+  ],
+  "title": "Build",
+  "type": "object"
+}
+

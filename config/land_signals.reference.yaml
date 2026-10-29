@@ -1,0 +1,188 @@
+# REFERENCE ONLY: bind source keys, variable names, units and time semantics to real Phase 3 outputs.
+schema_version: maati-feature-spec-v1
+name: land_signal_reference
+version: '1'
+mode: operational
+sources:
+- alias: nir
+  source_key: BIND_TO_CERTIFIED_PHASE3_SOURCE
+  variable: nir
+  units: '1'
+  time_kind: instant
+  max_age_hours: 240
+- alias: red
+  source_key: BIND_TO_CERTIFIED_PHASE3_SOURCE
+  variable: red
+  units: '1'
+  time_kind: instant
+  max_age_hours: 240
+- alias: swir16
+  source_key: BIND_TO_CERTIFIED_PHASE3_SOURCE
+  variable: swir16
+  units: '1'
+  time_kind: instant
+  max_age_hours: 240
+- alias: soil_moisture
+  source_key: BIND_TO_CERTIFIED_PHASE3_SOURCE
+  variable: soil_moisture
+  units: m3 m-3
+  time_kind: instant
+  max_age_hours: 240
+- alias: precipitation
+  source_key: BIND_TO_CERTIFIED_PHASE3_SOURCE
+  variable: precipitation
+  units: mm
+  time_kind: sum
+  max_age_hours: 240
+- alias: temperature_2m
+  source_key: BIND_TO_CERTIFIED_PHASE3_SOURCE
+  variable: temperature_2m
+  units: K
+  time_kind: mean
+  max_age_hours: 240
+- alias: et
+  source_key: BIND_TO_CERTIFIED_PHASE3_SOURCE
+  variable: et
+  units: mm
+  time_kind: sum
+  max_age_hours: 240
+- alias: soil_ph
+  source_key: BIND_TO_CERTIFIED_PHASE3_SOURCE
+  variable: soil_ph
+  units: pH
+  time_kind: static
+  max_age_hours: 240
+- alias: landcover
+  source_key: BIND_TO_CERTIFIED_PHASE3_SOURCE
+  variable: landcover
+  units: '1'
+  time_kind: static
+  max_age_hours: 240
+  class_code: '40'
+- alias: precipitation_forecast
+  source_key: BIND_TO_CERTIFIED_PHASE3_SOURCE
+  variable: precipitation_forecast
+  units: mm
+  time_kind: forecast
+  max_age_hours: 240
+  forecast_value_kind: total
+features:
+- name: nir_latest
+  op: latest
+  inputs:
+  - nir
+  units: '1'
+  description: Latest eligible co-registered cell band mean.
+- name: red_latest
+  op: latest
+  inputs:
+  - red
+  units: '1'
+  description: Latest eligible co-registered cell band mean.
+- name: swir16_latest
+  op: latest
+  inputs:
+  - swir16
+  units: '1'
+  description: Latest eligible co-registered cell band mean.
+- name: ndvi_of_cell_means
+  op: normalized_difference
+  inputs:
+  - nir_latest
+  - red_latest
+  units: '1'
+  description: Ratio of cell band means; not mean native-pixel NDVI.
+- name: ndmi_of_cell_means
+  op: normalized_difference
+  inputs:
+  - nir_latest
+  - swir16_latest
+  units: '1'
+  description: Requires matching native grids; precompute native index upstream if
+    resolutions differ.
+- name: moisture_latest
+  op: latest
+  inputs:
+  - soil_moisture
+  units: m3 m-3
+  description: Moisture signal, not a calibrated water-stress prediction.
+  window_hours: 168
+  min_samples: 1
+- name: moisture_mean_7d
+  op: rolling_mean
+  inputs:
+  - soil_moisture
+  units: m3 m-3
+  description: Moisture signal, not a calibrated water-stress prediction.
+  window_hours: 168
+  min_samples: 1
+- name: moisture_change_7d
+  op: delta
+  inputs:
+  - soil_moisture
+  units: m3 m-3
+  description: Moisture signal, not a calibrated water-stress prediction.
+  window_hours: 168
+  min_samples: 2
+- name: moisture_slope_7d
+  op: slope
+  inputs:
+  - soil_moisture
+  units: m3 m-3/day
+  description: Moisture signal, not a calibrated water-stress prediction.
+  window_hours: 168
+  min_samples: 2
+- name: moisture_anomaly_30d
+  op: anomaly_zscore
+  inputs:
+  - soil_moisture
+  units: '1'
+  description: Moisture signal, not a calibrated water-stress prediction.
+  window_hours: 720
+  min_samples: 3
+- name: rain_total_7d
+  op: rolling_sum
+  inputs:
+  - precipitation
+  units: mm
+  description: Complete-interval total; missing intervals do not become zero.
+  window_hours: 168
+  min_coverage: 1
+- name: temperature_mean_3d
+  op: rolling_mean
+  inputs:
+  - temperature_2m
+  units: K
+  description: Duration-weighted temperature mean.
+  window_hours: 72
+  min_coverage: 0.8
+- name: et_total_32d
+  op: rolling_sum
+  inputs:
+  - et
+  units: mm
+  description: Whole ET intervals only, no uniform spreading across dates.
+  window_hours: 768
+  min_coverage: 0.7
+- name: soil_ph_map
+  op: latest
+  inputs:
+  - soil_ph
+  units: pH
+  description: Mapped soil pH, not a recent laboratory diagnosis.
+- name: cropland_fraction
+  op: latest
+  inputs:
+  - landcover
+  units: '1'
+  description: Class 40 only if the selected product uses that legend.
+- name: rain_forecast_7d
+  op: forecast_sum
+  inputs:
+  - precipitation_forecast
+  units: mm
+  description: One forecast issuance with full horizon coverage.
+  horizon_end_hours: 168
+  min_coverage: 1
+
+

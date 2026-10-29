@@ -14,7 +14,8 @@ from .store import LakehouseStore
 
 def validate_claim(claim: dict, store: LakehouseStore) -> dict:
     with tempfile.TemporaryDirectory(prefix="maati-validate-") as tmp:
-        path = Path(tmp) / "asset"
+        suffix = Path(claim["raw_key"]).suffix.lower()
+        path = Path(tmp) / f"asset{suffix}"
         store.materialize(claim["raw_key"], path)
         with path.open("rb") as stream:
             actual_bytes, actual_sha256 = sha256_stream(stream)

@@ -1,0 +1,63 @@
+# Recipe fragments only. Bind actual layers, scaling and QA in an approved Job.
+# Different variables may require different water/cloud/snow QA policy.
+ndvi:
+  operation: normalized_difference
+  inputs: [nir, red]
+  units: "1"
+  valid_min: -1
+  valid_max: 1
+ndmi:
+  operation: normalized_difference
+  inputs: [nir, swir1]
+  units: "1"
+  valid_min: -1
+  valid_max: 1
+ndwi_mcfeeters:
+  operation: normalized_difference
+  inputs: [green, nir]
+  units: "1"
+  valid_min: -1
+  valid_max: 1
+mndwi:
+  operation: normalized_difference
+  inputs: [green, swir1]
+  units: "1"
+  valid_min: -1
+  valid_max: 1
+gndvi:
+  operation: normalized_difference
+  inputs: [nir, green]
+  units: "1"
+  valid_min: -1
+  valid_max: 1
+ndre:
+  operation: normalized_difference
+  inputs: [nir, rededge]
+  units: "1"
+  valid_min: -1
+  valid_max: 1
+nbr:
+  operation: normalized_difference
+  inputs: [nir, swir2]
+  units: "1"
+  valid_min: -1
+  valid_max: 1
+msi:
+  operation: ratio
+  inputs: [swir1, nir]
+  units: "1"
+evi:
+  operation: evi
+  inputs: [nir, red, blue]
+  units: "1"
+savi_l05:
+  operation: savi
+  inputs: [nir, red]
+  units: "1"
+bsi:
+  operation: bsi
+  inputs: [swir1, red, nir, blue]
+  units: "1"
+  valid_min: -1
+  valid_max: 1
+

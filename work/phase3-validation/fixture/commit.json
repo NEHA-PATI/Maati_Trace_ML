@@ -1,0 +1,10 @@
+{
+  "schema_version": "phase2.commit.v1",
+  "processing_id": "synthetic-phase2-001",
+  "test_only": true,
+  "files": {
+    "observations.json": "ca5834b8a9aab37aa7543e62727f71c2e0e3dd833fc0e6add3ca29c11a1e3b55",
+    "soil_moisture.quality.tif": "5ded1f8614555d9205d9b9901e6b38c9d1cac8e5f6321e41ccae23410b21f591",
+    "soil_moisture.tif": "aa0eca6e7d9a7172040fc56502101109cd6bd0a0c5992bc37ec3332ebeb7a776"
+  }
+}

@@ -7,12 +7,15 @@ from datetime import datetime, timezone
 from shared.config.settings import settings
 
 
-def connect():
+def connect(*, row_factory=None):
     try:
         import psycopg
     except ImportError as exc:
         raise RuntimeError("Install psycopg[binary] for inventory database operations") from exc
-    return psycopg.connect(settings.inventory_database_url)
+    connection_args = {}
+    if row_factory is not None:
+        connection_args["row_factory"] = row_factory
+    return psycopg.connect(settings.inventory_database_url, **connection_args)
 
 
 def register_receipt(receipt, provenance: dict, area_links: list[dict]) -> tuple[str, bool]:
@@ -99,7 +102,7 @@ def finish_task(claim: dict, worker_id: str, result: dict):
 def list_assets(limit: int = 100, state: str | None = None):
     with connect() as db, db.cursor() as cur:
         cur.execute("""SELECT asset_id,source_key,item_identity,asset_name,state,format,bytes,sha256,metadata,provenance,registered_at,validated_at
-          FROM ml_inventory.assets WHERE (%s IS NULL OR state=%s)
+          FROM ml_inventory.assets WHERE (%s::text IS NULL OR state=%s)
           ORDER BY registered_at DESC LIMIT %s""", (state, state, min(max(limit, 1), 500)))
         rows = cur.fetchall()
     return [{"asset_id": str(r[0]), "source_key": r[1], "item_identity": r[2], "asset_name": r[3],

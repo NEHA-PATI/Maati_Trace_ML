@@ -36,6 +36,12 @@ class Settings(BaseSettings):
     inventory_postgres_db: str = "maatitrace_ml"
     inventory_storage_uri_value: str = Field(default="", validation_alias="INVENTORY_STORAGE_URI")
     inventory_policy_version: str = "phase2a-v1"
+    science_manifest_directory: str = "./data/processed/manifests"
+    science_output_directory: str = "./data/processed/scientific"
+    science_cache_directory: str = "./data/processed/cache"
+    science_input_roots_json: str = "[]"
+    science_build_id: str = "development"
+    science_output_s3_uri: str = ""
 
     model_config = SettingsConfigDict(
         env_file=BACKEND_ROOT / ".env",

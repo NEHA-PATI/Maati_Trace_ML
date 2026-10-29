@@ -1,0 +1,152 @@
+{
+  "sentinel_2_l2a": {
+    "certification_status": "requires_real_asset_binding",
+    "mapper_version": null,
+    "evidence": [],
+    "golden_fixture_checksums": []
+  },
+  "sentinel_1_rtc": {
+    "certification_status": "requires_real_asset_binding",
+    "mapper_version": null,
+    "evidence": [],
+    "golden_fixture_checksums": []
+  },
+  "landsat_c2_l2": {
+    "certification_status": "requires_real_asset_binding",
+    "mapper_version": null,
+    "evidence": [],
+    "golden_fixture_checksums": []
+  },
+  "gpm_imerg_early": {
+    "certification_status": "requires_real_asset_binding",
+    "mapper_version": null,
+    "evidence": [],
+    "golden_fixture_checksums": []
+  },
+  "gpm_imerg_late": {
+    "certification_status": "requires_real_asset_binding",
+    "mapper_version": null,
+    "evidence": [],
+    "golden_fixture_checksums": []
+  },
+  "gpm_imerg_final": {
+    "certification_status": "requires_real_asset_binding",
+    "mapper_version": null,
+    "evidence": [],
+    "golden_fixture_checksums": []
+  },
+  "era5_land": {
+    "certification_status": "requires_real_asset_binding",
+    "mapper_version": null,
+    "evidence": [],
+    "golden_fixture_checksums": []
+  },
+  "smap_l4": {
+    "certification_status": "requires_real_asset_binding",
+    "mapper_version": null,
+    "evidence": [],
+    "golden_fixture_checksums": []
+  },
+  "modis_et_forward": {
+    "certification_status": "requires_real_asset_binding",
+    "mapper_version": null,
+    "evidence": [],
+    "golden_fixture_checksums": []
+  },
+  "modis_et_gapfilled": {
+    "certification_status": "requires_real_asset_binding",
+    "mapper_version": null,
+    "evidence": [],
+    "golden_fixture_checksums": []
+  },
+  "modis_lai_fpar": {
+    "certification_status": "requires_real_asset_binding",
+    "mapper_version": null,
+    "evidence": [],
+    "golden_fixture_checksums": []
+  },
+  "chirps_v3_prelim": {
+    "certification_status": "requires_real_asset_binding",
+    "mapper_version": null,
+    "evidence": [],
+    "golden_fixture_checksums": []
+  },
+  "chirps_v3_final_rnl": {
+    "certification_status": "requires_real_asset_binding",
+    "mapper_version": null,
+    "evidence": [],
+    "golden_fixture_checksums": []
+  },
+  "chirps_v3_final_sat": {
+    "certification_status": "requires_real_asset_binding",
+    "mapper_version": null,
+    "evidence": [],
+    "golden_fixture_checksums": []
+  },
+  "modis_lst": {
+    "certification_status": "requires_real_asset_binding",
+    "mapper_version": null,
+    "evidence": [],
+    "golden_fixture_checksums": []
+  },
+  "esa_worldcover": {
+    "certification_status": "requires_real_asset_binding",
+    "mapper_version": null,
+    "evidence": [],
+    "golden_fixture_checksums": []
+  },
+  "esa_cci_landcover": {
+    "certification_status": "requires_real_asset_binding",
+    "mapper_version": null,
+    "evidence": [],
+    "golden_fixture_checksums": []
+  },
+  "mcd12q1_landcover": {
+    "certification_status": "requires_real_asset_binding",
+    "mapper_version": null,
+    "evidence": [],
+    "golden_fixture_checksums": []
+  },
+  "cop_dem_glo30": {
+    "certification_status": "requires_real_asset_binding",
+    "mapper_version": null,
+    "evidence": [],
+    "golden_fixture_checksums": []
+  },
+  "soilgrids_v2": {
+    "certification_status": "requires_real_asset_binding",
+    "mapper_version": null,
+    "evidence": [],
+    "golden_fixture_checksums": []
+  },
+  "jrc_surface_water": {
+    "certification_status": "requires_real_asset_binding",
+    "mapper_version": null,
+    "evidence": [],
+    "golden_fixture_checksums": []
+  },
+  "hydrosheds_core": {
+    "certification_status": "requires_real_asset_binding",
+    "mapper_version": null,
+    "evidence": [],
+    "golden_fixture_checksums": []
+  },
+  "hydrobasins": {
+    "certification_status": "requires_real_asset_binding",
+    "mapper_version": null,
+    "evidence": [],
+    "golden_fixture_checksums": []
+  },
+  "hydrorivers": {
+    "certification_status": "requires_real_asset_binding",
+    "mapper_version": null,
+    "evidence": [],
+    "golden_fixture_checksums": []
+  },
+  "open_meteo_issued_forecast": {
+    "certification_status": "requires_real_asset_binding",
+    "mapper_version": null,
+    "evidence": [],
+    "golden_fixture_checksums": []
+  }
+}

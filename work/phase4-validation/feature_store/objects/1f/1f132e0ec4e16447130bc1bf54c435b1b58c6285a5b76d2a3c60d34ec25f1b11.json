@@ -1,0 +1,28 @@
+{
+  "build_id": "dd386430dcd316f0cdae4eb14de5b3bd3fb9c204bccb7826290700a7f7b875a0",
+  "evidence_rows": 51,
+  "failures": [],
+  "input_observations": 36,
+  "passed": true,
+  "rows": 18,
+  "states": {
+    "moisture_latest": {
+      "valid": 3
+    },
+    "moisture_mean_7d": {
+      "valid": 3
+    },
+    "moisture_slope_7d": {
+      "valid": 3
+    },
+    "ndvi_of_cell_means": {
+      "valid": 3
+    },
+    "nir_latest": {
+      "valid": 3
+    },
+    "red_latest": {
+      "valid": 3
+    }
+  }
+}

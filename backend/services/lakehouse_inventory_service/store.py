@@ -5,7 +5,7 @@ import os
 import shutil
 import tempfile
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import unquote, urlparse
 
 from services.acquisition.storage import s3_client
 
@@ -21,7 +21,7 @@ class LakehouseStore:
         parsed = urlparse(uri)
         self.scheme = parsed.scheme
         if self.scheme == "file":
-            path = parsed.path
+            path = unquote(parsed.path)
             if os.name == "nt" and len(path) > 2 and path[0] == "/" and path[2] == ":":
                 path = path[1:]
             elif os.name == "nt" and (path.startswith("/./") or path.startswith("/../")):

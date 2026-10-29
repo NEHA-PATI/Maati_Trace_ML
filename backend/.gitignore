@@ -245,3 +245,4 @@ data/*
 models/*
 !models/.gitkeep
 data/raw/
+data/processed/

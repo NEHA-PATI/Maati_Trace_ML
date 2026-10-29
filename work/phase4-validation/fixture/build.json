@@ -1,0 +1,114 @@
+{
+  "release": "phase4-4.0.0-fixture",
+  "spec": {
+    "name": "land_signals",
+    "version": "1",
+    "mode": "operational",
+    "sources": [
+      {
+        "alias": "nir",
+        "source_key": "synthetic",
+        "variable": "nir",
+        "units": "1",
+        "time_kind": "instant",
+        "max_age_hours": 48
+      },
+      {
+        "alias": "red",
+        "source_key": "synthetic",
+        "variable": "red",
+        "units": "1",
+        "time_kind": "instant",
+        "max_age_hours": 48
+      },
+      {
+        "alias": "soil_moisture",
+        "source_key": "synthetic",
+        "variable": "soil_moisture",
+        "units": "m3 m-3",
+        "time_kind": "instant",
+        "max_age_hours": 48
+      }
+    ],
+    "features": [
+      {
+        "name": "nir_latest",
+        "op": "latest",
+        "inputs": [
+          "nir"
+        ],
+        "units": "1",
+        "description": "Most recent eligible NIR."
+      },
+      {
+        "name": "red_latest",
+        "op": "latest",
+        "inputs": [
+          "red"
+        ],
+        "units": "1",
+        "description": "Most recent eligible red."
+      },
+      {
+        "name": "ndvi_of_cell_means",
+        "op": "normalized_difference",
+        "inputs": [
+          "nir_latest",
+          "red_latest"
+        ],
+        "units": "1",
+        "description": "NDVI from co-registered H3 band means, not mean native-pixel NDVI."
+      },
+      {
+        "name": "moisture_latest",
+        "op": "latest",
+        "inputs": [
+          "soil_moisture"
+        ],
+        "units": "m3 m-3",
+        "description": "Latest eligible moisture measurement."
+      },
+      {
+        "name": "moisture_mean_7d",
+        "op": "rolling_mean",
+        "inputs": [
+          "soil_moisture"
+        ],
+        "units": "m3 m-3",
+        "window_hours": 168,
+        "min_samples": 3,
+        "expected_step_hours": 24,
+        "min_coverage": 0.4,
+        "description": "Seven-day sample mean."
+      },
+      {
+        "name": "moisture_slope_7d",
+        "op": "slope",
+        "inputs": [
+          "soil_moisture"
+        ],
+        "units": "m3 m-3/day",
+        "window_hours": 168,
+        "min_samples": 3,
+        "description": "Linear daily moisture trend; not a stress diagnosis."
+      }
+    ]
+  },
+  "calendar": {
+    "start": "2026-01-08",
+    "end": "2026-01-10",
+    "timezone": "Asia/Kolkata",
+    "hour": 6
+  },
+  "cells": [
+    "8c3c80863ba19ff"
+  ],
+  "test_only": true,
+  "fixture_assets": [
+    {
+      "uri": "file:///D:/Maati%20Trace%20ML/Maati%20ML/work/phase4-validation/fixture/observations.parquet",
+      "sha256": "e01d63f4bacbaee0c0866d8cacf70828737bdfd40d342b192c96b22ffe6f10a1",
+      "bytes": 7977
+    }
+  ]
+}

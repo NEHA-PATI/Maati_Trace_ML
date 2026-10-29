@@ -241,5 +241,8 @@ def cancel(job_id: str, actor: str):
             cur.execute("UPDATE ml_acquisition.jobs SET status='cancelled',updated_at=now() WHERE job_id=%s AND status IN ('planned','running','partial') RETURNING job_id", (uuid.UUID(job_id),))
             if not cur.fetchone():
                 raise ValueError("Job is not cancellable")
-            cur.execute("UPDATE ml_acquisition.shards SET state='cancelled' WHERE job_id=%s AND state IN ('planned','retryable')", (uuid.UUID(job_id),))
+            cur.execute("""UPDATE ml_acquisition.shards
+                           SET state='cancelled', lease_owner=NULL, lease_until=NULL, updated_at=now()
+                           WHERE job_id=%s AND state IN ('planned','retryable','running')""",
+                        (uuid.UUID(job_id),))
             cur.execute("INSERT INTO ml_acquisition.events(job_id,event_type,message) VALUES(%s,'cancelled',%s)", (uuid.UUID(job_id), actor))

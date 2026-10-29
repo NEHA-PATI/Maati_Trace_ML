@@ -8,6 +8,13 @@ def discover_receipts(store, limit: int | None = None) -> dict:
     keys = store.receipt_keys()
     if limit:
         keys = keys[:limit]
+    shard_prefix = "catalog/shards/"
+    shards = []
+    for shard_key in store.list_keys(shard_prefix):
+        try:
+            shards.append((shard_key, store.read_json(shard_key)))
+        except Exception:
+            continue
     registered = 0
     duplicates = 0
     rejected = []
@@ -16,12 +23,7 @@ def discover_receipts(store, limit: int | None = None) -> dict:
             receipt = Receipt.from_payload(key, store.read_json(key))
             provenance = {"receipt_key": key, "discovery": "reconciliation"}
             links = []
-            shard_prefix = f"catalog/shards/"
-            for shard_key in store.list_keys(shard_prefix):
-                try:
-                    shard = store.read_json(shard_key)
-                except Exception:
-                    continue
+            for shard_key, shard in shards:
                 if shard.get("item_identity") == receipt.item_identity and shard.get("item_key", "").endswith(f"/{receipt.item_identity}.json"):
                     links.append({**shard, "shard_id": shard_key.split("/")[2] if len(shard_key.split("/")) > 2 else shard_key})
             _, created = register_receipt(receipt, provenance, links)

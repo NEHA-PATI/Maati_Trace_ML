@@ -249,3 +249,6 @@ data/*
 !models/
 models/*
 !models/.gitkeep
+# Local Phase 5 acceptance outputs, synthetic identity tokens and object store.
+/work/phase5-*
+/work/local_identity-*

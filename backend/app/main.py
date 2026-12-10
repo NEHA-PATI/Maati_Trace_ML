@@ -13,6 +13,7 @@ from services.lakehouse_inventory_service.api import router as inventory_router
 from services.scientific_standardization_service.router import router as scientific_router
 from services.h3_observation_lakehouse_service.maati_h3.api import app as h3_app
 from services.feature_engineering_service.maati_features.api import admin_router as feature_admin_router
+from services.label_evidence_service.maati_labels.api import admin_router as label_admin_router
 from shared.config.settings import settings
 from shared.observability.logging import configure_logging
 
@@ -25,6 +26,7 @@ app.include_router(inventory_router)
 app.include_router(scientific_router)
 app.include_router(h3_app.router)
 app.include_router(feature_admin_router)
+app.include_router(label_admin_router)
 
 
 @app.get("/health", tags=["health"])
